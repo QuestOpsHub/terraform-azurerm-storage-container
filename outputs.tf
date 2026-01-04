@@ -1,0 +1,22 @@
+#-------------------
+# Storage Container
+#-------------------
+output "name" {
+  description = "The Name of the Storage Container."
+  value       = azurerm_storage_container.storage_container.name
+}
+
+output "id" {
+  description = "The ID of the Storage Container."
+  value       = azurerm_storage_container.storage_container.id
+}
+
+output "has_immutability_policy" {
+  description = "Is there an Immutability Policy configured on this Storage Container?"
+  value       = azurerm_storage_container.storage_container.has_immutability_policy
+}
+
+output "has_legal_hold" {
+  description = "Is there a Legal Hold configured on this Storage Container?"
+  value       = azurerm_storage_container.storage_container.has_legal_hold
+}
